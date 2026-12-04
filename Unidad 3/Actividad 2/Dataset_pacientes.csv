@@ -1,0 +1,6 @@
+ID,Nombre,Edad,Sexo,Presion_Arterial,Colesterol,Diabetes,Fumador
+1,Ana,34,F,120,180,0,1
+2,Luis,45,M,135,220,1,1
+3,María,29,F,110,190,0,0
+4,Jorge,54,M,150,240,1,0
+5,Carla,41,F,128,200,0,0
